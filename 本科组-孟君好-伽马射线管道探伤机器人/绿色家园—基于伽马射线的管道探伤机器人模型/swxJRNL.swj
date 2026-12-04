@@ -1,0 +1,75 @@
+' ******************************************************************************
+' swxJRNL.swj - journal recorded on 06/29/24 by Merida
+' *****************************************************************************
+Dim swApp As Object
+
+Dim Part As Object
+Dim boolstatus As Boolean
+Dim longstatus As Long, longwarnings As Long
+
+Sub main()
+
+Set swApp = Application.SldWorks
+
+swApp.ActivateDoc2 "×°ÅäÌå", False, longstatus
+Set Part = swApp.ActiveDoc
+Set Part = swApp.ActiveDoc
+Dim myModelView As Object
+Set myModelView = Part.ActiveView
+myModelView.FrameLeft = 0
+myModelView.FrameTop = 0
+Set myModelView = Part.ActiveView
+myModelView.FrameState = swWindowState_e.swWindowMaximized
+boolstatus = Part.Extension.SelectByRay(0.07193791255161841036, 0.227996178051242282, 0.5981055524164844428, 0.8041031006671470749, -0.1974360522382866412, 0.5607470095988392744, 0.001883262179015305965, 2, False, 0, 0)
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.02321373881962906366
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.005368059050072075504, 0.0324992343474806919
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02147223620028830202, 0.08821220751459045439
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02684029525036037839, 0.1346396851538485817
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02415626572532433847, 0.08356945975066464027
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.002684029525036037752, 0.02785648658355488125
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.008052088575108112822, 0.02785648658355488125
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01610417715021622564, 0.07892671198673882615
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01610417715021622564, 0.0649984686949613838
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01073611810014415101, 0.05107022540318394144
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.002684029525036037752, 0.004642747763925813252
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.008052088575108112822, 0.02785648658355488125
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.005368059050072075504, 0.01857099105570325301
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.004642747763925813252
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.002684029525036037752, 0.009285495527851626504
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.002684029525036037752, 0.01857099105570325301
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.002684029525036037752, 0.01392824329177744062
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.005368059050072075504, 0.01857099105570325301
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.004642747763925813252
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.002684029525036037752, -0.03714198211140650602
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.002684029525036037752, -0.03714198211140650602
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.002684029525036037752, -0.004642747763925813252
+
+' Roll View
+Dim swModelView As Object
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Part.ClearSelection2 True
+swApp.ExitApp
+End Sub
